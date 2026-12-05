@@ -11,3 +11,5 @@ id_*
 !*.md
 **/.env
 **/practice/
+.app.pid
+app.log
