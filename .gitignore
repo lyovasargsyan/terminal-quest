@@ -13,3 +13,5 @@ id_*
 **/practice/
 .app.pid
 app.log
+.app.pid
+app.log
